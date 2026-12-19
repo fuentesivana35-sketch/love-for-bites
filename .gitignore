@@ -1,0 +1,11 @@
+Thumbs.db
+.DS_Store
+.env
+*.log
+assets/recortes/sabores/choc-sin-azucar.webp
+assets/recortes/sabores/chocolate-blanco.webp
+assets/recortes/sabores/chocolate.webp
+assets/recortes/sabores/enchilado.webp
+assets/recortes/sabores/matcha.webp
+assets/recortes/sabores/pretzel.webp
+assets/recortes/sabores/yogurt.webp

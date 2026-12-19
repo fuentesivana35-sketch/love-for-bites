@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Love For Bites · Something sweet, something lovely</title>
+<meta content="Love For Bites: snacks dulces y antojitos. Pretzels, frutos enchilados, almendras matcha, yogurt y chocolate. Para ti, tus eventos y tu negocio." name="description"/>
+<meta content="Love For Bites" property="og:title"/>
+<meta content="Snacks dulces y antojitos: pretzels, matcha, yogurt, chocolate y enchilados. Pequeños antojos, grandes momentos." property="og:description"/>
+<meta content="assets/frames/desktop/f_0001.webp" property="og:image"/>
+<meta content="#f3ebd8" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link as="image" href="assets/frames/desktop/f_0001.webp" rel="preload"/>
+<link href="estilo.css" rel="stylesheet"/>
+<link href="extras.css" rel="stylesheet"/>
+</head>
+<body>
+<svg aria-hidden="true" height="0" style="position:absolute" width="0">
+<symbol id="s-pretzel" viewBox="0 0 64 64"><path d="M32 56C12 44 4 30 8 18C12 6 28 6 32 20C36 6 52 6 56 18C60 30 52 44 32 56Z" fill="#f9d0ce" stroke="#4f5322" stroke-linejoin="round" stroke-width="3.2"/><path d="M19 15C27 24 38 36 47 44M45 15C37 24 26 36 17 44" fill="none" stroke="#4f5322" stroke-linecap="round" stroke-width="3.2"/><circle cx="13" cy="25" fill="#4f5322" r="1.7"/><circle cx="51" cy="25" fill="#4f5322" r="1.7"/><circle cx="32" cy="38" fill="#4f5322" r="1.7"/></symbol>
+<symbol id="s-almendra" viewBox="0 0 64 64"><path d="M32 5C50 14 56 36 32 60C8 36 14 14 32 5Z" fill="#b6bb79" stroke="#4f5322" stroke-linejoin="round" stroke-width="3.2"/><path d="M32 17C35 29 34 42 32 52" fill="none" stroke="#4f5322" stroke-linecap="round" stroke-width="3"/></symbol>
+<symbol id="s-bolita" viewBox="0 0 64 64"><circle cx="32" cy="32" fill="#fffaf0" r="22" stroke="#4f5322" stroke-width="3.2"/><path d="M19 26C22 19 27 16 33 16" fill="none" stroke="#4f5322" stroke-linecap="round" stroke-width="3"/><circle cx="40" cy="42" fill="#f297a0" r="2.6"/></symbol>
+<symbol id="s-mango" viewBox="0 0 64 64"><path d="M8 52C6 24 28 8 56 8C56 36 36 56 8 52Z" fill="#f297a0" stroke="#4f5322" stroke-linejoin="round" stroke-width="3.2"/><path d="M18 43C26 33 36 25 46 19" fill="none" stroke="#4f5322" stroke-linecap="round" stroke-width="3"/><circle cx="30" cy="40" fill="#4f5322" r="1.7"/><circle cx="40" cy="34" fill="#4f5322" r="1.7"/><circle cx="24" cy="30" fill="#4f5322" r="1.7"/></symbol>
+<symbol id="s-corazon" viewBox="0 0 64 64"><path d="M32 56C6 38 6 12 22 12C28 12 32 18 32 18C32 18 36 12 42 12C58 12 58 38 32 56Z" fill="#f297a0" stroke="#4f5322" stroke-linejoin="round" stroke-width="3.2"/><path d="M18 22C20 19 23 18 26 19" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3"/></symbol>
+</svg>
+<header class="topo">
+<a aria-label="Love For Bites, inicio" class="marca" href="#inicio">
+<img alt="Love For Bites" class="marca-logo" src="assets/logo.png"/>
+</a>
+<nav aria-label="Secciones" class="menu">
+<a href="#inicio">Home</a>
+<a href="#sobre">About us</a>
+<a href="#productos">Our products</a>
+<a href="#eventos">Events</a>
+<a href="#ubicaciones">Find us</a>
+<a href="#collab">Let's collab</a>
+<a class="menu-cta" href="#contacto">Contact Us</a>
+</nav>
+</header>
+<main>
+<!--APERTURA: el video se reproduce con el desplazamiento.-->
+<section class="cine" id="inicio" style="--altura: 440vh">
+<div class="cine-palco">
+<canvas aria-hidden="true" class="cine-canvas"></canvas>
+<div class="cine-vinheta"></div>
+<div class="momento" data-ate="0.28" data-de="0">
+<div class="painel painel--vidro">
+<h1 class="titulo-abertura">Something sweet, something lovely.</h1>
+<p class="apoio">Pequeños antojos, grandes momentos.</p>
+</div>
+</div>
+<div class="momento momento--direita" data-ate="0.64" data-de="0.36">
+<div class="painel painel--vidro">
+<p class="destaque">En Love For Bites creemos que siempre hay una buena razón para disfrutar algo delicioso.</p>
+</div>
+</div>
+<div class="momento momento--centro" data-ate="1" data-de="0.72">
+<div class="painel painel--vidro">
+<p class="destaque">A little bite, a lot of love.</p>
+<a class="botao" href="#contacto">Contact Us</a>
+</div>
+</div>
+<div class="muneca-hero"><button aria-label="Muñeca de Love For Bites: toca para ver una frase" class="muneca-btn" type="button"><img alt="Ilustración de una muñeca con un tazón sobre la cabeza" loading="lazy" src="assets/recortes/muneca-atrapa.webp"/><span aria-live="polite" class="fala"></span></button></div>
+<div aria-hidden="true" class="cine-dica"><span></span>scroll</div>
+</div>
+</section>
+
+<!--ABOUT US: arte a la derecha, texto a la izquierda-->
+<section class="secao" id="sobre">
+<img alt="" class="arte arte--direita" loading="lazy" src="assets/img/sobre.webp"/>
+<div class="secao-grade">
+<div class="painel revelar">
+<img alt="" class="mascota" loading="lazy" src="assets/recortes/mascota.webp"/>
+<span class="rotulo">01</span>
+<h2>A little bit about us</h2>
+<p>Love For Bites nace del gusto por los pequeños antojos y de la idea de convertir algo tan sencillo como disfrutar un snack en una experiencia especial.</p>
+<p>Somos una marca de snacks que combina sabores, texturas y presentaciones para ofrecer opciones diferentes, deliciosas y perfectas para compartir o disfrutar por tu cuenta.</p>
+<p>Nos encanta experimentar con diferentes ingredientes y crear combinaciones que hagan de cada bocado algo especial.</p>
+<p>Más que vender snacks, queremos formar parte de esos pequeños momentos que hacen bonito el día.</p>
+</div>
+</div>
+</section>
+
+<!--OUR PRODUCTS: foto a la izquierda, categorías con sabores a la derecha-->
+<section class="secao" id="productos">
+<img alt="Manos sosteniendo un vaso de pretzel con chocolate blanco, rodeado de bolsas Love For Bites" class="arte arte--foto arte--foto-esquerda" loading="lazy" src="assets/img/mano-vasos.webp"/>
+<div class="secao-grade secao-grade--direita">
+<div class="painel revelar">
+<span class="rotulo">02</span>
+<h2>Find your favorite bite!</h2>
+<p>Tenemos una variedad de snacks para todos los gustos. Desde opciones dulces y chocolatosas hasta combinaciones con un toque enchilado o sabores diferentes. Explora nuestro menú y encuentra tu próximo antojo favorito.</p>
+<div aria-label="Categorías" class="abas" role="tablist">
+<button aria-controls="cat-yogurt" aria-selected="true" class="aba" id="aba-yogurt" role="tab" type="button">Yogurt</button>
+<button aria-controls="cat-chocolate" aria-selected="false" class="aba" id="aba-chocolate" role="tab" tabindex="-1" type="button">Chocolate</button>
+<button aria-controls="cat-blanco" aria-selected="false" class="aba" id="aba-blanco" role="tab" tabindex="-1" type="button">Chocolate blanco</button>
+<button aria-controls="cat-sin-azucar" aria-selected="false" class="aba" id="aba-sin-azucar" role="tab" tabindex="-1" type="button">Chocolate sin azúcar</button>
+<button aria-controls="cat-matcha" aria-selected="false" class="aba" id="aba-matcha" role="tab" tabindex="-1" type="button">Matcha</button>
+<button aria-controls="cat-pretzel" aria-selected="false" class="aba" id="aba-pretzel" role="tab" tabindex="-1" type="button">Pretzel</button>
+<button aria-controls="cat-enchilado" aria-selected="false" class="aba" id="aba-enchilado" role="tab" tabindex="-1" type="button">Enchilado</button>
+</div>
+<div aria-labelledby="aba-yogurt" class="aba-painel" id="cat-yogurt" role="tabpanel">
+<img alt="Tazón de Yogurt: Nuez de la india" class="tazon" loading="lazy" src="assets/recortes/sabores/yogurt-nuez-de-la-india.webp"/>
+<ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Yogurt: Nuez de la india" data-img="assets/recortes/sabores/yogurt-nuez-de-la-india.webp" type="button">Nuez de la india</button></li><li><button aria-pressed="false" class="sabor" data-alt="Yogurt: Arándano" data-img="assets/recortes/sabores/yogurt-arandano.webp" type="button">Arándano</button></li><li><button aria-pressed="false" class="sabor" data-alt="Yogurt: Fresa" data-img="assets/recortes/sabores/yogurt-fresa.webp" type="button">Fresa</button></li><li><button aria-pressed="false" class="sabor" data-alt="Yogurt: Mango" data-img="assets/recortes/sabores/yogurt-mango.webp" type="button">Mango</button></li></ul>
+</div>
+<div aria-labelledby="aba-chocolate" class="aba-painel" hidden="" id="cat-chocolate" role="tabpanel">
+<img alt="Tazón de Chocolate: Nuez" class="tazon" loading="lazy" src="assets/recortes/sabores/chocolate-nuez.webp"/>
+<ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Chocolate: Nuez" data-img="assets/recortes/sabores/chocolate-nuez.webp" type="button">Nuez</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate: Galleta suspiro" data-img="assets/recortes/sabores/chocolate-galleta-suspiro.webp" type="button">Galleta suspiro</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate: Arándano" data-img="assets/recortes/sabores/chocolate-arandano.webp" type="button">Arándano</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate: Pasita" data-img="assets/recortes/sabores/chocolate-pasita.webp" type="button">Pasita</button></li></ul>
+</div>
+<div aria-labelledby="aba-blanco" class="aba-painel" hidden="" id="cat-blanco" role="tabpanel">
+<img alt="Tazón de Chocolate blanco: Galleta suspiro" class="tazon" loading="lazy" src="assets/recortes/sabores/chocolate-blanco-galleta-suspiro.webp"/>
+<ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Chocolate blanco: Galleta suspiro" data-img="assets/recortes/sabores/chocolate-blanco-galleta-suspiro.webp" type="button">Galleta suspiro</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate blanco: Almendra con café" data-img="assets/recortes/sabores/chocolate-blanco-almendra-con-cafe.webp" type="button">Almendra con café</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate blanco: Galleta suspiro con café" data-img="assets/recortes/sabores/chocolate-blanco-galleta-suspiro-con-cafe.webp" type="button">Galleta suspiro con café</button></li></ul>
+</div>
+<div aria-labelledby="aba-sin-azucar" class="aba-painel" hidden="" id="cat-sin-azucar" role="tabpanel">
+<img alt="Tazón de Chocolate sin azúcar: Bayas de goji" class="tazon" loading="lazy" src="assets/recortes/sabores/choc-sin-azucar-bayas-de-goji.webp"/>
+<ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Chocolate sin azúcar: Bayas de goji" data-img="assets/recortes/sabores/choc-sin-azucar-bayas-de-goji.webp" type="button">Bayas de goji</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Nuez" data-img="assets/recortes/sabores/choc-sin-azucar-nuez.webp" type="button">Nuez</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Pasita" data-img="assets/recortes/sabores/choc-sin-azucar-pasita.webp" type="button">Pasita</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Granos de café" data-img="assets/recortes/sabores/choc-sin-azucar-granos-de-cafe.webp" type="button">Granos de café</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Almendra" data-img="assets/recortes/sabores/choc-sin-azucar-almendra.webp" type="button">Almendra</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Chía" data-img="assets/recortes/sabores/choc-sin-azucar-chia.webp" type="button">Chía</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Avellana" data-img="assets/recortes/sabores/choc-sin-azucar-avellana.webp" type="button">Avellana</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Quinoa" data-img="assets/recortes/sabores/choc-sin-azucar-quinoa.webp" type="button">Quinoa</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Arándano" data-img="assets/recortes/sabores/choc-sin-azucar-arandano.webp" type="button">Arándano</button></li></ul>
+</div>
+<div aria-labelledby="aba-matcha" class="aba-painel" hidden="" id="cat-matcha" role="tabpanel">
+<img alt="Tazón de Matcha: Almendra" class="tazon" loading="lazy" src="assets/recortes/sabores/matcha-almendra.webp"/>
+<ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Matcha: Almendra" data-img="assets/recortes/sabores/matcha-almendra.webp" type="button">Almendra</button></li><li><button aria-pressed="false" class="sabor" data-alt="Matcha: Arándano" data-img="assets/recortes/sabores/matcha-arandano.webp" type="button">Arándano</button></li><li><button aria-pressed="false" class="sabor" data-alt="Matcha: Pasita" data-img="assets/recortes/sabores/matcha-pasita.webp" type="button">Pasita</button></li></ul>
+</div>
+<div aria-labelledby="aba-pretzel" class="aba-painel" hidden="" id="cat-pretzel" role="tabpanel">
+<img alt="Tazón de Pretzel: Chocolate" class="tazon" loading="lazy" src="assets/recortes/sabores/pretzel-chocolate.webp"/>
+<ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Pretzel: Chocolate" data-img="assets/recortes/sabores/pretzel-chocolate.webp" type="button">Chocolate</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Semi amargo" data-img="assets/recortes/sabores/pretzel-semi-amargo.webp" type="button">Semi amargo</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Chocolate blanco" data-img="assets/recortes/sabores/pretzel-chocolate-blanco.webp" type="button">Chocolate blanco</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Amargo" data-img="assets/recortes/sabores/pretzel-amargo.webp" type="button">Amargo</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Yogurt" data-img="assets/recortes/sabores/pretzel-yogurt.webp" type="button">Yogurt</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Lácteo" data-img="assets/recortes/sabores/pretzel-lacteo.webp" type="button">Lácteo</button></li></ul>
+</div>
+<div aria-labelledby="aba-enchilado" class="aba-painel" hidden="" id="cat-enchilado" role="tabpanel">
+<img alt="Tazón de Enchilado: Mango" class="tazon" loading="lazy" src="assets/recortes/sabores/enchilado-mango.webp"/>
+<ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Enchilado: Mango" data-img="assets/recortes/sabores/enchilado-mango.webp" type="button">Mango</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Fresa" data-img="assets/recortes/sabores/enchilado-fresa.webp" type="button">Fresa</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Piña" data-img="assets/recortes/sabores/enchilado-pina.webp" type="button">Piña</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Barras de tamarindo" data-img="assets/recortes/sabores/enchilado-barras-de-tamarindo.webp" type="button">Barras de tamarindo</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Manzana" data-img="assets/recortes/sabores/enchilado-manzana.webp" type="button">Manzana</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Chabacano" data-img="assets/recortes/sabores/enchilado-chabacano.webp" type="button">Chabacano</button></li></ul>
+</div>
+<p class="cierre">Cada antojo tiene algo especial. ¿Cuál será tu favorito?</p>
+</div>
+</div>
+</section>
+
+<!--Franja de frases-->
+<div class="faixa-wrap">
+<div class="muneca-corre"><button aria-label="Muñeca corriendo: toca para ver una frase" class="muneca-btn" type="button"><img alt="Ilustración de una niña corriendo con una bolsa" loading="lazy" src="assets/recortes/muneca-corre.webp"/><span aria-live="polite" class="fala"></span></button></div>
+<div aria-label="Frases de la marca" class="faixa" role="group">
+<div class="faixa-trilha">
+<span>A little bite, a lot of love.</span><span>Made for your cravings.</span><span>Happiness comes in little bites.</span><span>Your daily dose of something sweet.</span><span>Good snacks, good moods.</span><span>Life is better with a little treat.</span><span>Sweet moments start here.</span><span>Snack, smile, repeat.</span>
+<span aria-hidden="true">A little bite, a lot of love.</span><span aria-hidden="true">Made for your cravings.</span><span aria-hidden="true">Happiness comes in little bites.</span><span aria-hidden="true">Your daily dose of something sweet.</span><span aria-hidden="true">Good snacks, good moods.</span><span aria-hidden="true">Life is better with a little treat.</span><span aria-hidden="true">Sweet moments start here.</span><span aria-hidden="true">Snack, smile, repeat.</span>
+</div>
+</div></div>
+
+<!--EVENTS & CELEBRATIONS: arte a la derecha-->
+<section class="secao" id="eventos">
+<img alt="" class="arte arte--direita" loading="lazy" src="assets/img/eventos.webp"/>
+<div class="secao-grade">
+<div class="painel revelar">
+<span class="rotulo">03</span>
+<h2>Make your event a little sweeter!</h2>
+<p>¡Lleva Love For Bites a tu próximo evento! Tenemos opciones ideales para cumpleaños, reuniones, celebraciones y eventos especiales.</p>
+<p>Dale un giro diferente a las tradicionales mesas de dulces con una propuesta de snacks variados, presentaciones atractivas y sabores para todos los gustos. Queremos ayudarte a crear una experiencia deliciosa para tus invitados.</p>
+<p class="destaque-pequeno">¿Tienes un evento en mente? Contáctanos y platiquemos sobre cómo podemos formar parte de tu celebración.</p>
+<a class="botao" href="#contacto">Contact Us</a>
+</div>
+</div>
+</section>
+
+<!--FIND US: foto a la izquierda-->
+<section class="secao" id="ubicaciones">
+<img alt="Estante con bolsas y vasos de Love For Bites" class="arte arte--foto arte--foto-esquerda" loading="lazy" src="assets/img/estante.webp"/>
+<div class="secao-grade secao-grade--direita">
+<div class="painel revelar">
+<span class="rotulo">04</span>
+<h2>Find us near you!</h2>
+<p>¡También puedes encontrar Love For Bites en nuestros puntos de venta! Acércate, descubre nuestros productos y encuentra tu próximo snack favorito.</p>
+<p>Consulta nuestras ubicaciones y encuentra el punto de venta más cercano.</p>
+<ul class="pontos">
+<li><a href="https://www.instagram.com/theshop.conceptstore" rel="noopener" target="_blank">@theshop.conceptstore</a><address>Av. Cordillera de los Himalaya #722, San Luis Potosí</address></li>
+<li><a href="https://www.instagram.com/magconceptstore" rel="noopener" target="_blank">@magconceptstore</a><address>Plaza 979, Ciudad Valles, San Luis Potosí</address></li>
+</ul>
+</div>
+</div>
+</section>
+
+<!--LET'S COLLAB: foto a la derecha-->
+<section class="secao" id="collab">
+<img alt="Cloche dorada que revela dos bolsas Love For Bites" class="arte arte--foto arte--foto-direita" loading="lazy" src="assets/img/cloche.webp"/>
+<div class="secao-grade">
+<div class="painel revelar">
+<span class="rotulo">05</span>
+<h2>Let's grow together!</h2>
+<p>¿Tienes una cafetería, tienda o negocio y te gustaría incorporar Love For Bites a tu oferta? Nos encanta conectar con nuevos espacios y crear colaboraciones que nos permitan llegar a más personas.</p>
+<p>Si te interesa distribuir nuestros productos o explorar una posible colaboración, nos encantaría platicar contigo. ¡Hagamos algo delicioso juntos!</p>
+<a class="botao" href="#contacto">Contact Us</a>
+</div>
+</div>
+</section>
+
+<!--CONTACT: formulario que se envía al correo configurado en config.js-->
+<section class="secao secao--contato" id="contacto">
+<img alt="" class="arte arte--fundo arte--suave" loading="lazy" src="assets/img/contacto.webp"/>
+<div class="muneca-abraza"><button aria-label="Muñeca abrazando un pretzel: toca para ver una frase" class="muneca-btn" type="button"><img alt="Ilustración de una muñeca abrazando un pretzel gigante" loading="lazy" src="assets/recortes/muneca-abraza.webp"/><span aria-live="polite" class="fala"></span></button></div>
+<div class="painel painel--form revelar">
+<img alt="" class="mascota" loading="lazy" src="assets/recortes/mascota.webp"/>
+<span class="rotulo">06</span>
+<h2>Let's talk!</h2>
+<p>¿Tienes alguna duda, quieres realizar un pedido o te gustaría llevar Love For Bites a tu negocio o evento? ¡Nos encantaría escucharte! Escríbenos y hagamos algo delicioso.</p>
+<form class="form" novalidate="">
+<div class="campo">
+<label for="f-nome">Nombre</label>
+<input autocomplete="name" id="f-nome" name="nome" required=""/>
+</div>
+<div class="campo">
+<label for="f-email">Correo electrónico</label>
+<input autocomplete="email" id="f-email" name="email" required="" type="email"/>
+</div>
+<div class="campo">
+<label for="f-tel">WhatsApp</label>
+<input autocomplete="tel" id="f-tel" inputmode="tel" name="telefone" required="" type="tel"/>
+</div>
+<div class="campo campo--inteiro">
+<label for="f-msg">¿Cómo podemos ayudar?</label>
+<textarea id="f-msg" name="mensagem" rows="4"></textarea>
+</div>
+<input aria-hidden="true" autocomplete="off" class="pote" name="_honey" tabindex="-1" type="text"/>
+<button class="botao campo--inteiro" type="submit">Enviar</button>
+<p aria-live="polite" class="form-status campo--inteiro" role="status"></p>
+</form>
+<p class="contatos">
+<a href="https://www.instagram.com/loveforbites_" rel="noopener" target="_blank">Instagram: @loveforbites_</a>
+<a href="https://wa.me/524441066659" rel="noopener" target="_blank">WhatsApp: 444 106 6659</a>
+</p>
+</div>
+</section>
+</main>
+<footer class="rodape">
+<div class="painel rodape-painel">
+<img alt="Love For Bites" class="rodape-logo" loading="lazy" src="assets/logo.png"/>
+<div class="rodape-texto">
+<strong>Something sweet, something lovely.</strong>
+<span>Pequeños antojos, grandes momentos.</span>
+<span>Síguenos en redes sociales y descubre todo lo que tenemos preparado para ti.</span>
+</div>
+<span class="rodape-copy">© <span data-ano=""></span> Love For Bites. Todos los derechos reservados.</span>
+</div>
+</footer>
+<div aria-live="polite" class="placar">Snacks atrapados: <span data-cuenta="">0</span></div>
+<div aria-live="polite" class="brinde" role="status"><span>¡Qué antojo! Pide los tuyos.</span><a href="#contacto">Contact Us</a></div>
+<a aria-label="Conversar por WhatsApp" class="whats" rel="noopener" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z" fill="currentColor"></path></svg>
+</a>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="extras.js"></script>
+</body>
+</html>
