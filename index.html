@@ -10,12 +10,12 @@
 <meta content="Snacks dulces y antojitos: pretzels, matcha, yogurt, chocolate y enchilados. Pequeños antojos, grandes momentos." property="og:description"/>
 <meta content="assets/frames/desktop/f_0001.webp" property="og:image"/>
 <meta content="#f3ebd8" name="theme-color"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Pacifico&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
-<link as="image" href="assets/frames/desktop/f_0001.webp" rel="preload"/>
+<link as="font" crossorigin="" href="assets/fonts/pacifico.woff2" rel="preload" type="font/woff2"/>
+<link as="image" href="assets/frames/mobile/f_0001.webp" media="(max-width: 760px)" rel="preload"/>
+<link as="image" href="assets/frames/desktop/f_0001.webp" media="(min-width: 761px)" rel="preload"/>
+<link href="favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="estilo.css" rel="stylesheet"/>
-<link href="extras.css" rel="stylesheet"/>
 </head>
 <body>
 <svg aria-hidden="true" height="0" style="position:absolute" width="0">
@@ -27,7 +27,7 @@
 </svg>
 <header class="topo">
 <a aria-label="Love For Bites, inicio" class="marca" href="#inicio">
-<img alt="Love For Bites" class="marca-logo" src="assets/logo.png"/>
+<img alt="Love For Bites" class="marca-logo" decoding="async" fetchpriority="high" height="172" src="assets/logo.webp" width="152"/>
 </a>
 <nav aria-label="Secciones" class="menu">
 <a href="#inicio">Home</a>
@@ -45,7 +45,7 @@
 <div class="cine-palco">
 <canvas aria-hidden="true" class="cine-canvas"></canvas>
 <div class="cine-vinheta"></div>
-<div class="momento" data-ate="0.28" data-de="0">
+<div class="momento ativo" data-ate="0.28" data-de="0">
 <div class="painel painel--vidro">
 <h1 class="titulo-abertura">Something sweet, something lovely.</h1>
 <p class="apoio">Pequeños antojos, grandes momentos.</p>
@@ -62,17 +62,17 @@
 <a class="botao" href="#contacto">Contact Us</a>
 </div>
 </div>
-<div class="muneca-hero"><button aria-label="Muñeca de Love For Bites: toca para ver una frase" class="muneca-btn" type="button"><img alt="Ilustración de una muñeca con un tazón sobre la cabeza" loading="lazy" src="assets/recortes/muneca-atrapa.webp"/><span aria-live="polite" class="fala"></span></button></div>
+<div class="muneca-hero"><button aria-label="Muñeca de Love For Bites: toca para ver una frase" class="muneca-btn" type="button"><img alt="Ilustración de una muñeca con un tazón sobre la cabeza" decoding="async" height="447" src="assets/recortes/muneca-atrapa.webp" width="460"/><span aria-live="polite" class="fala"></span></button></div>
 <div aria-hidden="true" class="cine-dica"><span></span>scroll</div>
 </div>
 </section>
 
 <!--ABOUT US: arte a la derecha, texto a la izquierda-->
 <section class="secao" id="sobre">
-<img alt="" class="arte arte--direita" loading="lazy" src="assets/img/sobre.webp"/>
+<img alt="" class="arte arte--direita" loading="lazy" height="837" src="assets/img/sobre.webp" width="1500"/>
 <div class="secao-grade">
 <div class="painel revelar">
-<img alt="" class="mascota" loading="lazy" src="assets/recortes/mascota.webp"/>
+<img alt="" class="mascota" loading="lazy" height="291" src="assets/recortes/mascota.webp" width="271"/>
 <span class="rotulo">01</span>
 <h2>A little bit about us</h2>
 <p>Love For Bites nace del gusto por los pequeños antojos y de la idea de convertir algo tan sencillo como disfrutar un snack en una experiencia especial.</p>
@@ -85,7 +85,7 @@
 
 <!--OUR PRODUCTS: foto a la izquierda, categorías con sabores a la derecha-->
 <section class="secao" id="productos">
-<img alt="Manos sosteniendo un vaso de pretzel con chocolate blanco, rodeado de bolsas Love For Bites" class="arte arte--foto arte--foto-esquerda" loading="lazy" src="assets/img/mano-vasos.webp"/>
+<img alt="Manos sosteniendo un vaso de pretzel con chocolate blanco, rodeado de bolsas Love For Bites" class="arte arte--foto arte--foto-esquerda" loading="lazy" height="925" src="assets/img/mano-vasos.webp" width="738"/>
 <div class="secao-grade secao-grade--direita">
 <div class="painel revelar">
 <span class="rotulo">02</span>
@@ -101,31 +101,31 @@
 <button aria-controls="cat-enchilado" aria-selected="false" class="aba" id="aba-enchilado" role="tab" tabindex="-1" type="button">Enchilado</button>
 </div>
 <div aria-labelledby="aba-yogurt" class="aba-painel" id="cat-yogurt" role="tabpanel">
-<img alt="Tazón de Yogurt: Nuez de la india" class="tazon" loading="lazy" src="assets/recortes/sabores/yogurt-nuez-de-la-india.webp"/>
+<img alt="Tazón de Yogurt: Nuez de la india" class="tazon" loading="lazy" height="400" width="400" src="assets/recortes/sabores/yogurt-nuez-de-la-india.webp"/>
 <ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Yogurt: Nuez de la india" data-img="assets/recortes/sabores/yogurt-nuez-de-la-india.webp" type="button">Nuez de la india</button></li><li><button aria-pressed="false" class="sabor" data-alt="Yogurt: Arándano" data-img="assets/recortes/sabores/yogurt-arandano.webp" type="button">Arándano</button></li><li><button aria-pressed="false" class="sabor" data-alt="Yogurt: Fresa" data-img="assets/recortes/sabores/yogurt-fresa.webp" type="button">Fresa</button></li><li><button aria-pressed="false" class="sabor" data-alt="Yogurt: Mango" data-img="assets/recortes/sabores/yogurt-mango.webp" type="button">Mango</button></li></ul>
 </div>
 <div aria-labelledby="aba-chocolate" class="aba-painel" hidden="" id="cat-chocolate" role="tabpanel">
-<img alt="Tazón de Chocolate: Nuez" class="tazon" loading="lazy" src="assets/recortes/sabores/chocolate-nuez.webp"/>
+<img alt="Tazón de Chocolate: Nuez" class="tazon" loading="lazy" height="400" width="400" src="assets/recortes/sabores/chocolate-nuez.webp"/>
 <ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Chocolate: Nuez" data-img="assets/recortes/sabores/chocolate-nuez.webp" type="button">Nuez</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate: Galleta suspiro" data-img="assets/recortes/sabores/chocolate-galleta-suspiro.webp" type="button">Galleta suspiro</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate: Arándano" data-img="assets/recortes/sabores/chocolate-arandano.webp" type="button">Arándano</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate: Pasita" data-img="assets/recortes/sabores/chocolate-pasita.webp" type="button">Pasita</button></li></ul>
 </div>
 <div aria-labelledby="aba-blanco" class="aba-painel" hidden="" id="cat-blanco" role="tabpanel">
-<img alt="Tazón de Chocolate blanco: Galleta suspiro" class="tazon" loading="lazy" src="assets/recortes/sabores/chocolate-blanco-galleta-suspiro.webp"/>
+<img alt="Tazón de Chocolate blanco: Galleta suspiro" class="tazon" loading="lazy" height="400" width="400" src="assets/recortes/sabores/chocolate-blanco-galleta-suspiro.webp"/>
 <ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Chocolate blanco: Galleta suspiro" data-img="assets/recortes/sabores/chocolate-blanco-galleta-suspiro.webp" type="button">Galleta suspiro</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate blanco: Almendra con café" data-img="assets/recortes/sabores/chocolate-blanco-almendra-con-cafe.webp" type="button">Almendra con café</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate blanco: Galleta suspiro con café" data-img="assets/recortes/sabores/chocolate-blanco-galleta-suspiro-con-cafe.webp" type="button">Galleta suspiro con café</button></li></ul>
 </div>
 <div aria-labelledby="aba-sin-azucar" class="aba-painel" hidden="" id="cat-sin-azucar" role="tabpanel">
-<img alt="Tazón de Chocolate sin azúcar: Bayas de goji" class="tazon" loading="lazy" src="assets/recortes/sabores/choc-sin-azucar-bayas-de-goji.webp"/>
+<img alt="Tazón de Chocolate sin azúcar: Bayas de goji" class="tazon" loading="lazy" height="400" width="400" src="assets/recortes/sabores/choc-sin-azucar-bayas-de-goji.webp"/>
 <ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Chocolate sin azúcar: Bayas de goji" data-img="assets/recortes/sabores/choc-sin-azucar-bayas-de-goji.webp" type="button">Bayas de goji</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Nuez" data-img="assets/recortes/sabores/choc-sin-azucar-nuez.webp" type="button">Nuez</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Pasita" data-img="assets/recortes/sabores/choc-sin-azucar-pasita.webp" type="button">Pasita</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Granos de café" data-img="assets/recortes/sabores/choc-sin-azucar-granos-de-cafe.webp" type="button">Granos de café</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Almendra" data-img="assets/recortes/sabores/choc-sin-azucar-almendra.webp" type="button">Almendra</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Chía" data-img="assets/recortes/sabores/choc-sin-azucar-chia.webp" type="button">Chía</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Avellana" data-img="assets/recortes/sabores/choc-sin-azucar-avellana.webp" type="button">Avellana</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Quinoa" data-img="assets/recortes/sabores/choc-sin-azucar-quinoa.webp" type="button">Quinoa</button></li><li><button aria-pressed="false" class="sabor" data-alt="Chocolate sin azúcar: Arándano" data-img="assets/recortes/sabores/choc-sin-azucar-arandano.webp" type="button">Arándano</button></li></ul>
 </div>
 <div aria-labelledby="aba-matcha" class="aba-painel" hidden="" id="cat-matcha" role="tabpanel">
-<img alt="Tazón de Matcha: Almendra" class="tazon" loading="lazy" src="assets/recortes/sabores/matcha-almendra.webp"/>
+<img alt="Tazón de Matcha: Almendra" class="tazon" loading="lazy" height="400" width="400" src="assets/recortes/sabores/matcha-almendra.webp"/>
 <ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Matcha: Almendra" data-img="assets/recortes/sabores/matcha-almendra.webp" type="button">Almendra</button></li><li><button aria-pressed="false" class="sabor" data-alt="Matcha: Arándano" data-img="assets/recortes/sabores/matcha-arandano.webp" type="button">Arándano</button></li><li><button aria-pressed="false" class="sabor" data-alt="Matcha: Pasita" data-img="assets/recortes/sabores/matcha-pasita.webp" type="button">Pasita</button></li></ul>
 </div>
 <div aria-labelledby="aba-pretzel" class="aba-painel" hidden="" id="cat-pretzel" role="tabpanel">
-<img alt="Tazón de Pretzel: Chocolate" class="tazon" loading="lazy" src="assets/recortes/sabores/pretzel-chocolate.webp"/>
+<img alt="Tazón de Pretzel: Chocolate" class="tazon" loading="lazy" height="400" width="400" src="assets/recortes/sabores/pretzel-chocolate.webp"/>
 <ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Pretzel: Chocolate" data-img="assets/recortes/sabores/pretzel-chocolate.webp" type="button">Chocolate</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Semi amargo" data-img="assets/recortes/sabores/pretzel-semi-amargo.webp" type="button">Semi amargo</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Chocolate blanco" data-img="assets/recortes/sabores/pretzel-chocolate-blanco.webp" type="button">Chocolate blanco</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Amargo" data-img="assets/recortes/sabores/pretzel-amargo.webp" type="button">Amargo</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Yogurt" data-img="assets/recortes/sabores/pretzel-yogurt.webp" type="button">Yogurt</button></li><li><button aria-pressed="false" class="sabor" data-alt="Pretzel: Lácteo" data-img="assets/recortes/sabores/pretzel-lacteo.webp" type="button">Lácteo</button></li></ul>
 </div>
 <div aria-labelledby="aba-enchilado" class="aba-painel" hidden="" id="cat-enchilado" role="tabpanel">
-<img alt="Tazón de Enchilado: Mango" class="tazon" loading="lazy" src="assets/recortes/sabores/enchilado-mango.webp"/>
+<img alt="Tazón de Enchilado: Mango" class="tazon" loading="lazy" height="400" width="400" src="assets/recortes/sabores/enchilado-mango.webp"/>
 <ul class="sabores"><li><button aria-pressed="true" class="sabor" data-alt="Enchilado: Mango" data-img="assets/recortes/sabores/enchilado-mango.webp" type="button">Mango</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Fresa" data-img="assets/recortes/sabores/enchilado-fresa.webp" type="button">Fresa</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Piña" data-img="assets/recortes/sabores/enchilado-pina.webp" type="button">Piña</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Barras de tamarindo" data-img="assets/recortes/sabores/enchilado-barras-de-tamarindo.webp" type="button">Barras de tamarindo</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Manzana" data-img="assets/recortes/sabores/enchilado-manzana.webp" type="button">Manzana</button></li><li><button aria-pressed="false" class="sabor" data-alt="Enchilado: Chabacano" data-img="assets/recortes/sabores/enchilado-chabacano.webp" type="button">Chabacano</button></li></ul>
 </div>
 <p class="cierre">Cada antojo tiene algo especial. ¿Cuál será tu favorito?</p>
@@ -135,7 +135,7 @@
 
 <!--Franja de frases-->
 <div class="faixa-wrap">
-<div class="muneca-corre"><button aria-label="Muñeca corriendo: toca para ver una frase" class="muneca-btn" type="button"><img alt="Ilustración de una niña corriendo con una bolsa" loading="lazy" src="assets/recortes/muneca-corre.webp"/><span aria-live="polite" class="fala"></span></button></div>
+<div class="muneca-corre"><button aria-label="Muñeca corriendo: toca para ver una frase" class="muneca-btn" type="button"><img alt="Ilustración de una niña corriendo con una bolsa" loading="lazy" height="342" src="assets/recortes/muneca-corre.webp" width="340"/><span aria-live="polite" class="fala"></span></button></div>
 <div aria-label="Frases de la marca" class="faixa" role="group">
 <div class="faixa-trilha">
 <span>A little bite, a lot of love.</span><span>Made for your cravings.</span><span>Happiness comes in little bites.</span><span>Your daily dose of something sweet.</span><span>Good snacks, good moods.</span><span>Life is better with a little treat.</span><span>Sweet moments start here.</span><span>Snack, smile, repeat.</span>
@@ -145,7 +145,7 @@
 
 <!--EVENTS & CELEBRATIONS: arte a la derecha-->
 <section class="secao" id="eventos">
-<img alt="" class="arte arte--direita" loading="lazy" src="assets/img/eventos.webp"/>
+<img alt="" class="arte arte--direita" loading="lazy" height="837" src="assets/img/eventos.webp" width="1500"/>
 <div class="secao-grade">
 <div class="painel revelar">
 <span class="rotulo">03</span>
@@ -160,7 +160,7 @@
 
 <!--FIND US: foto a la izquierda-->
 <section class="secao" id="ubicaciones">
-<img alt="Estante con bolsas y vasos de Love For Bites" class="arte arte--foto arte--foto-esquerda" loading="lazy" src="assets/img/estante.webp"/>
+<img alt="Estante con bolsas y vasos de Love For Bites" class="arte arte--foto arte--foto-esquerda" loading="lazy" height="1102" src="assets/img/estante.webp" width="620"/>
 <div class="secao-grade secao-grade--direita">
 <div class="painel revelar">
 <span class="rotulo">04</span>
@@ -177,7 +177,7 @@
 
 <!--LET'S COLLAB: foto a la derecha-->
 <section class="secao" id="collab">
-<img alt="Cloche dorada que revela dos bolsas Love For Bites" class="arte arte--foto arte--foto-direita" loading="lazy" src="assets/img/cloche.webp"/>
+<img alt="Cloche dorada que revela dos bolsas Love For Bites" class="arte arte--foto arte--foto-direita" loading="lazy" height="960" src="assets/img/cloche.webp" width="640"/>
 <div class="secao-grade">
 <div class="painel revelar">
 <span class="rotulo">05</span>
@@ -191,10 +191,10 @@
 
 <!--CONTACT: formulario que se envía al correo configurado en config.js-->
 <section class="secao secao--contato" id="contacto">
-<img alt="" class="arte arte--fundo arte--suave" loading="lazy" src="assets/img/contacto.webp"/>
-<div class="muneca-abraza"><button aria-label="Muñeca abrazando un pretzel: toca para ver una frase" class="muneca-btn" type="button"><img alt="Ilustración de una muñeca abrazando un pretzel gigante" loading="lazy" src="assets/recortes/muneca-abraza.webp"/><span aria-live="polite" class="fala"></span></button></div>
+<img alt="" class="arte arte--fundo arte--suave" loading="lazy" height="726" src="assets/img/contacto.webp" width="1300"/>
+<div class="muneca-abraza"><button aria-label="Muñeca abrazando un pretzel: toca para ver una frase" class="muneca-btn" type="button"><img alt="Ilustración de una muñeca abrazando un pretzel gigante" loading="lazy" height="454" src="assets/recortes/muneca-abraza.webp" width="500"/><span aria-live="polite" class="fala"></span></button></div>
 <div class="painel painel--form revelar">
-<img alt="" class="mascota" loading="lazy" src="assets/recortes/mascota.webp"/>
+<img alt="" class="mascota" loading="lazy" height="291" src="assets/recortes/mascota.webp" width="271"/>
 <span class="rotulo">06</span>
 <h2>Let's talk!</h2>
 <p>¿Tienes alguna duda, quieres realizar un pedido o te gustaría llevar Love For Bites a tu negocio o evento? ¡Nos encantaría escucharte! Escríbenos y hagamos algo delicioso.</p>
@@ -228,7 +228,7 @@
 </main>
 <footer class="rodape">
 <div class="painel rodape-painel">
-<img alt="Love For Bites" class="rodape-logo" loading="lazy" src="assets/logo.png"/>
+<img alt="Love For Bites" class="rodape-logo" decoding="async" height="172" loading="lazy" src="assets/logo.webp" width="152"/>
 <div class="rodape-texto">
 <strong>Something sweet, something lovely.</strong>
 <span>Pequeños antojos, grandes momentos.</span>

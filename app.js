@@ -31,8 +31,10 @@
       const fila = [];
       for (const passo of [8, 4, 2, 1]) for (let i = 0; i < total; i += passo) if (!fila.includes(i)) fila.push(i);
       let k = 0;
-      const lote = () => { for (let n = 0; n < 6 && k < fila.length; n++) carregar(fila[k++]); if (k < fila.length) setTimeout(lote, 40); };
-      lote();
+      const lote = () => { for (let n = 0; n < 4 && k < fila.length; n++) carregar(fila[k++]); if (k < fila.length) setTimeout(lote, 60); };
+      // La carga de los 160 cuadros espera a que la página esté lista y el navegador libre
+      const empezar = () => ("requestIdleCallback" in window ? requestIdleCallback(lote, { timeout: 2500 }) : setTimeout(lote, 1200));
+      if (document.readyState === "complete") empezar(); else addEventListener("load", empezar, { once: true });
     }
 
     const pronto = (i) => quadros[i] && quadros[i].complete && quadros[i].naturalWidth;
@@ -45,7 +47,7 @@
     };
 
     const ajustar = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const dpr = Math.min(window.devicePixelRatio || 1, celular ? 1.5 : 2);
       canvas.width = Math.round(canvas.clientWidth * dpr);
       canvas.height = Math.round(canvas.clientHeight * dpr);
       desenhado = -1;
@@ -77,19 +79,23 @@
       cine.classList.toggle("andou", p > 0.02);
     };
 
+    // El bucle solo corre mientras hay movimiento (scroll o suavizado); en reposo no gasta nada
+    let corriendo = false;
     const quadro = () => {
       alvo = progresso() * (total - 1);
       atual += (alvo - atual) * 0.18; // suaviza: sensación de película, no de diapositiva
       if (Math.abs(alvo - atual) < 0.05) atual = alvo;
       desenhar(Math.round(atual));
       atualizarMomentos(atual / (total - 1));
-      requestAnimationFrame(quadro);
+      if (atual !== alvo) requestAnimationFrame(quadro); else corriendo = false;
     };
+    const despertar = () => { if (!corriendo && !reduzir) { corriendo = true; requestAnimationFrame(quadro); } };
 
-    addEventListener("resize", ajustar);
+    addEventListener("resize", () => { ajustar(); despertar(); });
+    addEventListener("scroll", despertar, { passive: true });
     ajustar();
     if (reduzir) atualizarMomentos(0);
-    else requestAnimationFrame(quadro);
+    else despertar();
   }
 
   /*  ── Parallax leve en las artes ────────────────────────────────────────────  */

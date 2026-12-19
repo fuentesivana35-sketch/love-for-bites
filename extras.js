@@ -77,6 +77,7 @@
 
   /*  ── Lluvia de snacks ilustrados: se atrapan con un clic ─────────────────────  */
   if (reduzir) return;
+  const iniciarLluvia = () => {
   const tipos = ["pretzel", "almendra", "bolita", "mango", "corazon"];
   const capa = document.createElement("div");
   capa.className = "chuva";
@@ -98,7 +99,7 @@
     return { l: r.left + r.width * m, r: r.left + r.width * (1 - m), t: r.top - 8, b: r.top + r.height * 0.26, cx: r.left + r.width / 2 };
   };
 
-  const total = celular ? 9 : 15;
+  const total = celular ? 6 : 13;
   const itens = [];
   const sortear = (it, arriba) => {
     it.tipo = tipos[Math.floor(Math.random() * tipos.length)];
@@ -182,4 +183,9 @@
   };
   document.addEventListener("visibilitychange", () => { antes = performance.now(); });
   requestAnimationFrame(quadro);
+  };
+
+  // La lluvia no es crítica: arranca cuando la página ya cargó y el navegador está libre
+  const arrancar = () => ("requestIdleCallback" in window ? requestIdleCallback(iniciarLluvia, { timeout: 3000 }) : setTimeout(iniciarLluvia, 1500));
+  if (document.readyState === "complete") arrancar(); else addEventListener("load", arrancar, { once: true });
 })();
