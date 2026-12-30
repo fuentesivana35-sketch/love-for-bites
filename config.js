@@ -12,10 +12,4 @@ window.SITE = {
     web3formsChave: "",
     assunto: "Nuevo contacto por el sitio web Love For Bites",
   },
-
-  frames: {
-    total: 160,
-    desktop: "assets/frames/desktop/f_{n}.webp",
-    mobile: "assets/frames/mobile/f_{n}.webp",
-  },
 };
