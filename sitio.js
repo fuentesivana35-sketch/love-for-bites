@@ -4,8 +4,13 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const pedirSvg = (id) => fetch(`assets/dibujos/${id}.svg`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); });
+  // empaque como imagen ligera, para los que solo se ven chicos
+  const ligero = (id, caja) => Object.assign(new Image(360, 600), { src: `assets/dibujos/ligeros/${id}.webp`, alt: "", decoding: "async", onerror: () => caja.remove() });
   let copia = 0;
   const conIdsPropios = (s) => { const k = `s${++copia}-`; return s.replace(/\bid="/g, `id="${k}`).replace(/(url\(#|href="#)/g, `$1${k}`); };
+
+  // antes de saltar a una sección se calcula toda la página, para caer en su lugar
+  document.addEventListener("click", (e) => { if (e.target.closest('a[href^="#"]')) document.documentElement.classList.remove("lejos"); }, true);
 
   // --- menú ------------------------------------------------------------------
   const nav = $("#nav"), hamburguesa = $("#abrir-menu");
@@ -42,7 +47,7 @@
     const d = document.createElement("div");
     Object.assign(d.style, { left: `${x}%`, top: `${y}%`, rotate: `${giro}deg`, animationDelay: `${1.6 + i * .22}s` });
     hueco.append(d);
-    pedirSvg(id).then((s) => { d.innerHTML = conIdsPropios(s); }).catch(() => d.remove());
+    d.append(ligero(id, d));
   });
 
   let pendiente = false;
@@ -170,7 +175,7 @@
     b.style.animationDelay = `${i * .18}s`;
     b.addEventListener("pointerenter", () => { b.classList.remove("brinca"); void b.offsetWidth; b.classList.add("brinca"); });
     $$(".repisa", vitrina)[i < 3 ? 0 : 1].append(b);
-    pedirSvg(id).then((s) => { b.innerHTML = conIdsPropios(s); }).catch(() => b.remove());
+    b.append(ligero(id, b));
   }), .3);
   alVerse($$(".puntos li"), (el) => el.classList.add("llego"), .7);
 

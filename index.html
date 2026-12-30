@@ -9,7 +9,7 @@
 <meta property="og:description" content="Snacks dulces y antojitos: pretzels, matcha, yogurt, chocolate y enchilados. Pequeños antojos, grandes momentos.">
 <meta property="og:image" content="https://love-for-bites.vercel.app/assets/og.png">
 <meta name="theme-color" content="#F297A0">
-<script>document.documentElement.className = "js";</script>
+<script>document.documentElement.className = location.hash ? "js" : "js lejos";</script>
 <link rel="preload" href="assets/fonts/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -19,13 +19,13 @@
 <header class="nav en-entrada" id="nav">
   <a class="nav-logo" href="#inicio" aria-label="Love For Bites, inicio"></a>
   <nav class="nav-menu" id="menu" aria-label="Secciones">
-    <a href="#inicio"><img src="assets/dibujos/s-pretzel.svg" alt="">Home</a>
-    <a href="#sobre"><img src="assets/dibujos/s-bolsa.svg" alt="">About us</a>
-    <a href="#productos"><img src="assets/dibujos/s-vaso.svg" alt="">Our products</a>
-    <a href="#eventos"><img src="assets/dibujos/s-almendra.svg" alt="">Events</a>
-    <a href="#ubicaciones"><img src="assets/dibujos/s-fresa.svg" alt="">Find us</a>
-    <a href="#collab"><img src="assets/dibujos/s-vaso.svg" alt="">Let's collab</a>
-    <a href="#contacto"><img src="assets/dibujos/s-pretzel.svg" alt="">Contact Us</a>
+    <a href="#inicio"><img src="assets/dibujos/s-pretzel.svg" alt="" width="52" height="52" loading="lazy">Home</a>
+    <a href="#sobre"><img src="assets/dibujos/s-bolsa.svg" alt="" width="52" height="52" loading="lazy">About us</a>
+    <a href="#productos"><img src="assets/dibujos/s-vaso.svg" alt="" width="52" height="52" loading="lazy">Our products</a>
+    <a href="#eventos"><img src="assets/dibujos/s-almendra.svg" alt="" width="52" height="52" loading="lazy">Events</a>
+    <a href="#ubicaciones"><img src="assets/dibujos/s-fresa.svg" alt="" width="52" height="52" loading="lazy">Find us</a>
+    <a href="#collab"><img src="assets/dibujos/s-vaso.svg" alt="" width="52" height="52" loading="lazy">Let's collab</a>
+    <a href="#contacto"><img src="assets/dibujos/s-pretzel.svg" alt="" width="52" height="52" loading="lazy">Contact Us</a>
   </nav>
   <button type="button" class="mi-ticket" id="mibolsa" aria-haspopup="dialog">Mi ticket <span id="piezas">0</span></button>
   <button type="button" class="hamburguesa" id="abrir-menu" aria-expanded="false" aria-controls="menu">Menú</button>
@@ -74,7 +74,7 @@
     <button type="button" class="boton" id="antojo-agregar">Agregar a mi ticket</button>
   </div>
 </section>
-<div class="asoma " style="--de:var(--rosita);--a:var(--crema)"><button type="button" class="bicho" aria-label="Toca a el vaso"><img src="assets/dibujos/s-vaso.svg" alt="" loading="lazy"></button><p class="globo" aria-live="polite"></p></div>
+<div class="asoma " style="--de:var(--rosita);--a:var(--crema)"><button type="button" class="bicho" aria-label="Toca a el vaso"><img src="assets/dibujos/s-vaso.svg" alt="" loading="lazy" width="536" height="612"></button><p class="globo" aria-live="polite"></p></div>
 <section id="productos">
   <div class="intro">
     <h2>Our products</h2>
@@ -113,13 +113,13 @@
   <p class="pie-tienda">Cada antojo tiene algo especial. ¿Cuál será tu favorito?</p>
   <noscript><p class="vacio">Para ver la tienda activa JavaScript o escríbenos por <a href="https://wa.me/524441066659">WhatsApp</a>.</p></noscript>
 </section>
-<div class="asoma izq" style="--de:var(--crema);--a:var(--rosita)"><button type="button" class="bicho" aria-label="Toca a la bolsa"><img src="assets/dibujos/s-bolsa.svg" alt="" loading="lazy"></button><p class="globo" aria-live="polite"></p></div>
+<div class="asoma izq" style="--de:var(--crema);--a:var(--rosita)"><button type="button" class="bicho" aria-label="Toca a la bolsa"><img src="assets/dibujos/s-bolsa.svg" alt="" loading="lazy" width="442" height="830"></button><p class="globo" aria-live="polite"></p></div>
 <section class="bloque sobre" id="sobre">
   <div class="lamina lamina--mono" aria-hidden="true">
     <div class="paseo">
       <i style="--d:url(assets/dibujos/p-vaso.svg)"></i><i style="--d:url(assets/dibujos/p-almendra.svg)"></i><i style="--d:url(assets/dibujos/p-fresa.svg)"></i><i style="--d:url(assets/dibujos/p-bolsa.svg)"></i><i style="--d:url(assets/dibujos/p-pretzel.svg)"></i>
     </div>
-    <img src="assets/dibujos/mono.svg" alt="" loading="lazy">
+    <img src="assets/dibujos/mono.svg" alt="" loading="lazy" width="1572" height="1300">
   </div>
   <div class="texto">
     <h2>A little bit about us</h2>
@@ -147,7 +147,7 @@
     <a class="boton" href="#contacto">Contact Us</a>
   </div>
 </section>
-<div class="asoma " style="--de:var(--rosita);--a:var(--oliva)"><button type="button" class="bicho" aria-label="Toca a la fresa"><img src="assets/dibujos/s-fresa.svg" alt="" loading="lazy"></button><p class="globo" aria-live="polite"></p></div>
+<div class="asoma " style="--de:var(--rosita);--a:var(--oliva)"><button type="button" class="bicho" aria-label="Toca a la fresa"><img src="assets/dibujos/s-fresa.svg" alt="" loading="lazy" width="548" height="664"></button><p class="globo" aria-live="polite"></p></div>
 <section class="bloque puntos" id="ubicaciones">
   <div class="texto">
     <h2>Find us near you!</h2>
@@ -159,7 +159,7 @@
     <li><i class="camina" style="--d:url(assets/dibujos/p-pretzel.svg)" aria-hidden="true"></i><a href="https://www.instagram.com/magconceptstore" target="_blank" rel="noopener">@magconceptstore</a><address>Plaza 979, Ciudad Valles, San Luis Potosí</address></li>
   </ul>
 </section>
-<div class="asoma izq" style="--de:var(--oliva);--a:var(--crema)"><button type="button" class="bicho" aria-label="Toca a la almendra"><img src="assets/dibujos/s-almendra.svg" alt="" loading="lazy"></button><p class="globo" aria-live="polite"></p></div>
+<div class="asoma izq" style="--de:var(--oliva);--a:var(--crema)"><button type="button" class="bicho" aria-label="Toca a la almendra"><img src="assets/dibujos/s-almendra.svg" alt="" loading="lazy" width="530" height="794"></button><p class="globo" aria-live="polite"></p></div>
 <section class="bloque collab" id="collab">
   <div class="local">
     <div class="cartel"><span>Tu negocio</span><b aria-hidden="true">+</b><i role="img" aria-label="Love For Bites"></i></div>
@@ -177,7 +177,7 @@
     <a class="boton" href="#contacto">Contact Us</a>
   </div>
 </section>
-<div class="asoma " style="--de:var(--crema);--a:var(--oliva)"><button type="button" class="bicho" aria-label="Toca a el pretzel"><img src="assets/dibujos/s-pretzel.svg" alt="" loading="lazy"></button><p class="globo" aria-live="polite"></p></div>
+<div class="asoma " style="--de:var(--crema);--a:var(--oliva)"><button type="button" class="bicho" aria-label="Toca a el pretzel"><img src="assets/dibujos/s-pretzel.svg" alt="" loading="lazy" width="549" height="641"></button><p class="globo" aria-live="polite"></p></div>
 <section class="hablar" id="contacto">
   <form class="tarjeta" id="form" novalidate>
     <h2>Let's talk!</h2>
@@ -244,7 +244,7 @@
     <div class="ticket" id="ticket-final"></div>
     <div class="despedida" id="despedida" aria-hidden="true" hidden>
       <span class="rollito"></span>
-      <img class="almendra" src="assets/dibujos/almendra.svg" alt="">
+      <img class="almendra" src="assets/dibujos/almendra.svg" alt="" width="730" height="790">
     </div>
     <button type="button" class="boton ancho" id="enviar">Enviar por WhatsApp</button>
     <div id="listo" hidden>
